@@ -6,8 +6,8 @@
 # After publishing vX.Y.Z, replace version + sha256 (see scripts/bump-homebrew-cask.sh).
 
 cask "bige-ops" do
-  version "0.19.0"
-  sha256 "3784bd5a09710e4db15f996f2578db745fd9527e045ebd426ec37f3d8e40a73f"
+  version "0.19.1"
+  sha256 "9e29ac54fcc76f3f2b6a66728fb24bb4ca2ce29d37d0ba4fc908119c6ae42b7e"
 
   url "https://github.com/simondelamarre/bige-ops-releases/releases/download/v#{version}/bige-ops-#{version}-macos-aarch64.dmg"
   name "bige-ops"
